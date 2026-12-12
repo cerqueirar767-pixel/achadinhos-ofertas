@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Achadinhos, ofertas e produtos selecionados do Mercado Livre.">
+<title>Achadinhos & Ofertas</title>
+<style>
+:root{--yellow:#ffe600;--ink:#202124;--muted:#666;--bg:#f5f6f8;--blue:#3483fa}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--yellow);padding:24px 16px 20px;text-align:center}
+.wrap{max-width:1100px;margin:auto;padding:0 16px}
+h1{margin:0;font-size:clamp(27px,5vw,42px);letter-spacing:-1px}
+header p{margin:8px 0 0;font-size:15px}
+.search{display:flex;gap:8px;max-width:620px;margin:20px auto 0}
+.search input{flex:1;min-width:0;padding:13px 14px;border:0;border-radius:9px;font-size:15px}
+.search button{border:0;border-radius:9px;padding:0 18px;background:#222;color:#fff;font-weight:bold;cursor:pointer}
+nav{background:#fff;border-bottom:1px solid #e7e7e7;position:sticky;top:0;z-index:5}
+.navinner{display:flex;gap:9px;overflow:auto;padding:12px 0}
+.navinner a{white-space:nowrap;text-decoration:none;color:#333;background:#f1f1f1;padding:9px 13px;border-radius:20px;font-size:14px}
+main{padding:25px 0 45px}
+.hero{background:#fff;border-radius:16px;padding:22px;margin-bottom:22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.hero h2{margin:0 0 7px;font-size:24px}.hero p{margin:0;color:var(--muted);line-height:1.5}
+.tag{background:#fff4a8;padding:10px 13px;border-radius:10px;font-weight:bold;white-space:nowrap}
+.sectionhead{display:flex;justify-content:space-between;align-items:end;margin:25px 0 13px}
+.sectionhead h2{margin:0;font-size:22px}.sectionhead span{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.card{background:#fff;border:1px solid #e9e9e9;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.photo{height:155px;background:#f0f1f3;display:grid;place-items:center;color:#777;font-size:14px;text-align:center;padding:12px}
+.photo img{width:100%;height:100%;object-fit:contain}
+.info{padding:14px;display:flex;flex-direction:column;flex:1}
+.info h3{font-size:16px;margin:0 0 8px;line-height:1.35}
+.price{font-size:21px;font-weight:bold;margin:3px 0 12px}
+.note{font-size:12px;color:var(--muted);margin-bottom:12px}
+.buy{display:block;text-align:center;text-decoration:none;background:var(--blue);color:#fff;padding:12px;border-radius:9px;font-weight:bold;margin-top:auto}
+.buy:hover{filter:brightness(.94)}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cat{background:#fff;padding:18px 10px;border-radius:12px;text-align:center;text-decoration:none;color:#222;font-weight:bold;border:1px solid #eee}
+.cat b{display:block;font-size:25px;margin-bottom:7px}
+footer{background:#222;color:#eee;padding:25px 16px;text-align:center;font-size:13px;line-height:1.6}
+footer a{color:#ffe600}
+.disclosure{max-width:800px;margin:15px auto 0;color:#bbb}
+.empty{display:none;text-align:center;padding:24px;color:var(--muted);background:#fff;border-radius:12px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.categories{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.hero{display:block}.tag{display:inline-block;margin-top:13px}.photo{height:135px}.info{padding:11px}.info h3{font-size:14px}.price{font-size:19px}.search button{padding:0 12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>🛍️ Achadinhos & Ofertas</h1>
+    <p>Ofertas selecionadas para facilitar suas compras!</p>
+    <form class="search" onsubmit="event.preventDefault();filtrar();">
+      <input id="busca" type="search" placeholder="O que você está procurando?">
+      <button type="submit">Buscar</button>
+    </form>
+  </div>
+</header>
+<nav><div class="wrap navinner">
+  <a href="#ofertas">🔥 Ofertas</a><a href="#celulares">📱 Celulares</a><a href="#casa">🏠 Casa</a><a href="#tecnologia">💻 Tecnologia</a><a href="#cozinha">🍳 Cozinha</a><a href="#fitness">🏃 Fitness</a>
+</div></nav>
+<main class="wrap">
+  <section class="hero">
+    <div><h2>Encontre seu próximo achadinho!</h2><p>Produtos, novidades e oportunidades em um só lugar.<br>Confira os detalhes e compre diretamente no Mercado Livre.</p></div>
+    <div class="tag">⭐ Ofertas em destaque</div>
+  </section>
+
+  <div class="sectionhead"><h2>Escolha uma categoria</h2><span>Toque para explorar</span></div>
+  <section class="categories">
+    <a class="cat" href="#celulares"><b>📱</b>Celulares</a>
+    <a class="cat" href="#casa"><b>🏠</b>Casa</a>
+    <a class="cat" href="#tecnologia"><b>💻</b>Tecnologia</a>
+    <a class="cat" href="#cozinha"><b>🍳</b>Cozinha</a>
+  </section>
+
+  <section id="ofertas">
+    <div class="sectionhead"><h2>🔥 Ofertas e achadinhos</h2><span>Atualize com seus links</span></div>
+    <div class="grid" id="produtos">
+      <!-- MODELO DE PRODUTO: duplique este bloco para adicionar outros produtos.
+           Troque NOME, PREÇO, FOTO e COLE SEU LINK DE AFILIADO no href do botão. -->
+      <article class="card" data-category="celulares tecnologia">
+        <div class="photo">Adicione aqui a foto do produto</div>
+        <div class="info"><h3>Nome do produto 1</h3><div class="price">R$ 00,00</div><div class="note">Confira preço e disponibilidade no anúncio.</div><a class="buy" href="#" target="_blank" rel="noopener">Ver oferta</a></div>
+      </article>
+      <article class="card" data-category="casa cozinha">
+        <div class="photo">Adicione aqui a foto do produto</div>
+        <div class="info"><h3>Nome do produto 2</h3><div class="price">R$ 00,00</div><div class="note">Confira preço e disponibilidade no anúncio.</div><a class="buy" href="#" target="_blank" rel="noopener">Ver oferta</a></div>
+      </article>
+      <article class="card" data-category="tecnologia">
+        <div class="photo">Adicione aqui a foto do produto</div>
+        <div class="info"><h3>Nome do produto 3</h3><div class="price">R$ 00,00</div><div class="note">Confira preço e disponibilidade no anúncio.</div><a class="buy" href="#" target="_blank" rel="noopener">Ver oferta</a></div>
+      </article>
+      <article class="card" data-category="fitness casa">
+        <div class="photo">Adicione aqui a foto do produto</div>
+        <div class="info"><h3>Nome do produto 4</h3><div class="price">R$ 00,00</div><div class="note">Confira preço e disponibilidade no anúncio.</div><a class="buy" href="#" target="_blank" rel="noopener">Ver oferta</a></div>
+      </article>
+    </div>
+    <div class="empty" id="vazio">Nenhum produto encontrado. Tente outra busca.</div>
+  </section>
+  <section id="celulares"><div class="sectionhead"><h2>📱 Celulares</h2></div><p>Adicione produtos desta categoria nos cards acima.</p></section>
+  <section id="casa"><div class="sectionhead"><h2>🏠 Casa e decoração</h2></div><p>Adicione produtos desta categoria nos cards acima.</p></section>
+  <section id="tecnologia"><div class="sectionhead"><h2>💻 Tecnologia</h2></div><p>Adicione produtos desta categoria nos cards acima.</p></section>
+  <section id="cozinha"><div class="sectionhead"><h2>🍳 Cozinha</h2></div><p>Adicione produtos desta categoria nos cards acima.</p></section>
+  <section id="fitness"><div class="sectionhead"><h2>🏃 Fitness e esporte</h2></div><p>Adicione produtos desta categoria nos cards acima.</p></section>
+</main>
+<footer>
+  <strong>Achadinhos & Ofertas</strong><br>
+  Este site pode participar de programas de afiliados. Podemos receber comissão por compras realizadas por meio dos links, sem custo adicional para você.
+  <div class="disclosure">Preços, condições, estoque e entrega são definidos pelo vendedor e podem mudar. Confirme as informações na página do produto no Mercado Livre.</div>
+</footer>
+<script>
+function filtrar(){
+ const q=document.getElementById('busca').value.toLowerCase().trim();
+ let visiveis=0;
+ document.querySelectorAll('#produtos .card').forEach(card=>{
+   const ok=card.innerText.toLowerCase().includes(q);
+   card.style.display=ok?'flex':'none'; if(ok)visiveis++;
+ });
+ document.getElementById('vazio').style.display=visiveis?'none':'block';
+}
+</script>
+</body>
+</html>
